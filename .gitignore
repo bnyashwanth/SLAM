@@ -1,0 +1,52 @@
+# IDE/workspace files
+.vscode/
+.idea/
+*.code-workspace
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# ROS2/colcon build artifacts
+**/build/
+**/install/
+**/log/
+**/colcon*/
+
+# Temporary folders
+**/tmp/
+
+# Database artifacts
+*.db3
+
+# Large datasets or generated data
+**/data/
+
+# LaTeX build outputs
+**/*.aux
+**/*.bbl
+**/*.blg
+**/*.dvi
+**/*.log
+**/*.pdf
+
+# Compiled outputs
+*.d
+*.slo
+*.lo
+*.o
+*.obj
+*.gch
+*.pch
+*.so
+*.dylib
+*.dll
+*.mod
+*.smod
+*.lai
+*.la
+*.a
+*.lib
+*.exe
+*.out
+*.app
